@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Novi Jugoslavija ⭐</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101820;
+  color: white;
+  text-align: center;
+}
+header {
+  background: #19344a;
+  padding: 35px 15px;
+  border-bottom: 5px solid #d5b44a;
+}
+h1 { font-size: 30px; }
+main {
+  max-width: 500px;
+  margin: 25px auto;
+  padding: 20px;
+}
+.card {
+  background: #1d2b38;
+  padding: 25px;
+  border-radius: 15px;
+}
+select, button {
+  width: 100%;
+  padding: 14px;
+  margin: 10px 0;
+  border-radius: 8px;
+  font-size: 16px;
+}
+select {
+  background: #101820;
+  color: white;
+}
+button {
+  background: #d5b44a;
+  border: none;
+  font-weight: bold;
+}
+.option {
+  display: block;
+  padding: 12px;
+  text-align: left;
+}
+small { color: #bdc9d4; }
+</style>
+</head>
+<body>
+
+<header>
+  <div style="font-size:45px">🇾🇺 ⭐</div>
+  <h1>NOVI JUGOSLAVIJA</h1>
+  <p>Eine unabhängige Meinungsumfrage</p>
+</header>
+
+<main>
+<div class="card">
+<h2>Soll es ein neues Jugoslawien geben?</h2>
+
+<form id="poll">
+<select id="country" required>
+<option value="">Dein Herkunftsland</option>
+<option>Serbien</option>
+<option>Kroatien</option>
+<option>Bosnien und Herzegowina</option>
+<option>Slowenien</option>
+<option>Montenegro</option>
+<option>Nordmazedonien</option>
+<option>Kosovo</option>
+<option>Anderes Land</option>
+</select>
+
+<label class="option">
+<input type="radio" name="vote" value="Ja" required> Ja ⭐
+</label>
+<label class="option">
+<input type="radio" name="vote" value="Nein"> Nein
+</label>
+<label class="option">
+<input type="radio" name="vote" value="Unsicher"> Unsicher
+</label>
+
+<button type="submit">Meine Stimme abgeben</button>
+</form>
+
+<p id="message"></p>
+<small>Unabhängige, nicht-offizielle Meinungsumfrage. Stimmen werden derzeit nur auf diesem Gerät gespeichert.</small>
+</div>
+</main>
+
+<script>
+document.getElementById("poll").onsubmit = function(e) {
+  e.preventDefault();
+  const country = document.getElementById("country").value;
+  const vote = document.querySelector('input[name="vote"]:checked').value;
+  localStorage.setItem("novi_vote", JSON.stringify({country, vote}));
+  document.getElementById("message").textContent =
+    "Danke! Deine Antwort wurde gespeichert ⭐";
+};
+</script>
+
+</body>
+</html>

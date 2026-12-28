@@ -87,27 +87,14 @@ small { color: #bdc9d4; }
 <label class="option">
 <input type="radio" name="vote" value="Unsicher"> Unsicher
 </label>
-button onclick="checkAnswer('Serbien')">Serbien</button>
-<button onclick="checkAnswer('Kroatien')">Kroatien</button>
-<p id="game-feedback"></p>
 
-<script>/
 <button type="submit">Meine Stimme abgeben</button>
 </form>
 
-/script\script\//function
-checkAnswer(country) {
-const feedback =
-document.getElementByld('game-feedback');
-if (country === 'Serbien') {
-feedback.textContent = 'Richtig!';
-} else {
-feedback.textContent
 <p id="message"></p>
 <small>Unabhängige, nicht-offizielle Meinungsumfrage. Stimmen werden derzeit nur auf diesem Gerät gespeichert.</small>
 </div>
 </main>
- <div id="game-container" style="display: none;"><h3>Kleines Minispiel</h3><button onclick="playGame()">Start</button></div>
 
 <script>
 document.getElementById("poll").onsubmit = function(e) {
@@ -116,22 +103,10 @@ document.getElementById("poll").onsubmit = function(e) {
   const vote = document.querySelector('input[name="vote"]:checked').value;
   localStorage.setItem("novi_vote", JSON.stringify({country, vote}));
   document.getElementById("message").textContent =
-    
-     document.getElementById('poll').style.display = 'none';
-document.getElementById('game-container').style.display = 'block';
-
-    Danke! Deine Antwort wurde gespeichert ⭐";
+    "Danke! Deine Antwort wurde gespeichert ⭐";
 };
-</script> function
-checkAnswer(country) {
-const feedback =
-document.getElementByld('game-feedback');
-if (country === 'Serbien') {
-feedback.textContent = 'Richtig!';
-} else {
-  
-
-
+</script>
 
 </body>
 </html>
+So, ich schick dir jetzt äh und ja.

@@ -87,10 +87,22 @@ small { color: #bdc9d4; }
 <label class="option">
 <input type="radio" name="vote" value="Unsicher"> Unsicher
 </label>
+button onclick="checkAnswer('Serbien')">Serbien</button>
+<button onclick="checkAnswer('Kroatien')">Kroatien</button>
+<p id="game-feedback"></p>
+
 
 <button type="submit">Meine Stimme abgeben</button>
 </form>
 
+function
+checkAnswer(country) {
+const feedback =
+document.getElementByld('game-feedback');
+if (country === 'Serbien') {
+feedback.textContent = 'Richtig!';
+} else {
+feedback.textContent
 <p id="message"></p>
 <small>Unabhängige, nicht-offizielle Meinungsumfrage. Stimmen werden derzeit nur auf diesem Gerät gespeichert.</small>
 </div>
@@ -110,7 +122,16 @@ document.getElementById('game-container').style.display = 'block';
 
     Danke! Deine Antwort wurde gespeichert ⭐";
 };
-</script>
+</script> function
+checkAnswer(country) {
+const feedback =
+document.getElementByld('game-feedback');
+if (country === 'Serbien') {
+feedback.textContent = 'Richtig!';
+} else {
+  
+
+
 
 </body>
 </html>

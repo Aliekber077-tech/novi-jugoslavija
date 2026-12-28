@@ -95,6 +95,7 @@ small { color: #bdc9d4; }
 <small>Unabhängige, nicht-offizielle Meinungsumfrage. Stimmen werden derzeit nur auf diesem Gerät gespeichert.</small>
 </div>
 </main>
+ <div id="game-container" style="display: none;"><h3>Kleines Minispiel</h3><button onclick="playGame()">Start</button></div>
 
 <script>
 document.getElementById("poll").onsubmit = function(e) {
@@ -103,7 +104,11 @@ document.getElementById("poll").onsubmit = function(e) {
   const vote = document.querySelector('input[name="vote"]:checked').value;
   localStorage.setItem("novi_vote", JSON.stringify({country, vote}));
   document.getElementById("message").textContent =
-    "Danke! Deine Antwort wurde gespeichert ⭐";
+    
+     document.getElementById('poll').style.display = 'none';
+document.getElementById('game-container').style.display = 'block';
+
+    Danke! Deine Antwort wurde gespeichert ⭐";
 };
 </script>
 
